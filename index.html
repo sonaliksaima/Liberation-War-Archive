@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War Archive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+ <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand text-white fw-bold" href="#">Liberation War Archive</a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#"> Documents </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Interviews </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Photographs </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Navbar End -->
+     <!-- home page -->
+      <section class="intro-section text-center py-5">
+    <div class="container">
+        <h1 class="fw-bold mb-4">Liberation War Archive</h1>
+        <p class="lead intro-text">
+            The Liberation War Archive preserves the history, sacrifices, and heroic stories of Bangladesh’s 1971 struggle for independence. 
+            It serves as a digital platform to explore important documents, personal testimonies, and powerful photographs that reflect the courage of the nation.
+        </p>
+    </div>
+</section>
+
+
+<!-- ================= FEATURED SECTION ================= -->
+<section class="featured-section py-5">
+    <div class="container">
+
+        <h2 class="text-center text-white mb-5">Featured Collections</h2>
+
+        <div class="row g-4">
+
+            <!-- Documents -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="./img/pexels-arafat-tarif-820895-15278113.jpg" class="card-img-top" alt="Documents">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Historical Documents</h5>
+                        <p class="card-text">
+                            Access official records, declarations, and correspondence from the Liberation War.
+                        </p>
+                        <a href="#" class="btn btn-success">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interviews -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="./img/pexels-bijoy2459-5111819.jpg" class="card-img-top" alt="Interviews">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Interviews</h5>
+                        <p class="card-text">
+                            Listen to real stories and experiences from freedom fighters and witnesses.
+                        </p>
+                        <a href="#" class="btn btn-success">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photographs -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="./img/pexels-raju-36953647.jpg" class="card-img-top" alt="Photos">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Photographs</h5>
+                        <p class="card-text">
+                            Discover rare images capturing key moments, places, and people of the war.
+                        </p>
+                        <a href="#" class="btn btn-success">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- documenting -->
+ <section class="documents-section  py-5">
+    <div class="container">
+
+        <h2 class="text-center text-white mb-4">Historical Documents</h2>
+        <p class="text-center text-light mb-5">
+            Explore treaties, declarations, and official records from the Liberation War.
+        </p>
+
+        <!-- CATEGORY FILTER (STATIC) -->
+        <div class="text-center mb-4">
+            <span class="badge bg-light text-dark m-1">Type: Declaration</span>
+            <span class="badge bg-light text-dark m-1">Type: Treaty</span>
+            <span class="badge bg-light text-dark m-1">Type: Correspondence</span>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- DOCUMENT 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Declaration of Independence</h5>
+                        <p class="doc-meta">
+                            📅 Date: 26 March 1971<br>
+                            📂 Type: Declaration
+                        </p>
+                        <p class="card-text">
+                            Official declaration marking the independence of Bangladesh.
+                        </p>
+
+                        <!-- Button trigger modal -->
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#doc1">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOCUMENT 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Mujibnagar Government Proclamation</h5>
+                        <p class="doc-meta">
+                            📅 Date: 10 April 1971<br>
+                            📂 Type: Official Document
+                        </p>
+                        <p class="card-text">
+                            Formation of the provisional government during the war.
+                        </p>
+
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#doc2">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOCUMENT 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">International Correspondence</h5>
+                        <p class="doc-meta">
+                            📅 Date: 1971<br>
+                            📂 Type: Correspondence
+                        </p>
+                        <p class="card-text">
+                            Letters and diplomatic communications during the war.
+                        </p>
+
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#doc3">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= MODALS ================= -->
+
+<!-- Modal 1 -->
+<div class="modal fade" id="doc1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5>Declaration of Independence</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Date:</strong> 26 March 1971</p>
+                <p><strong>Source:</strong> Public Domain Archive</p>
+                <p>
+                    This historic document ঘোষণা করে বাংলাদেশের স্বাধীনতা এবং মুক্তিযুদ্ধের সূচনা।
+                </p>
+                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" target="_blank" class="btn btn-success">
+                    View Document (PDF)
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="doc2">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5>Mujibnagar Government Proclamation</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Date:</strong> 10 April 1971</p>
+                <p><strong>Source:</strong> Historical Archive</p>
+                <p>
+                    This document outlines the formation of the provisional government of Bangladesh.
+                </p>
+                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" target="_blank" class="btn btn-success">
+                    View Document (PDF)
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="doc3">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5>International Correspondence</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Date:</strong> 1971</p>
+                <p><strong>Source:</strong> Diplomatic Records</p>
+                <p>
+                    A collection of international letters and communications regarding the war.
+                </p>
+                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" target="_blank" class="btn btn-success">
+                    View Document (PDF)
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+     <!-- interview section -->
+      <section class="interview-section py-5">
+    <div class="container">
+
+        <h2 class="text-center text-white mb-4">Interviews Archive</h2>
+        <p class="text-center text-light mb-5">
+            Listen to powerful stories from individuals who experienced the Liberation War.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- Interview 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    
+                    <!-- Video -->
+                    <iframe class="card-img-top"
+                       <iframe width="560" height="315" src="https://www.youtube.com/embed/i_CKLPpWtkA?si=jaRK_qblY7_L7pkb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>>
+                    </iframe>
+
+                    <div class="card-body">
+                        <h5 class="card-title">Abdul Rahman</h5>
+                        <p class="bio">
+                            <strong>Role:</strong> Freedom Fighter<br>
+                            <strong>Location:</strong> Dhaka<br>
+                            <strong>Age (1971):</strong> 22
+                        </p>
+
+                        <p class="summary">
+                            He shares his experiences of joining the resistance and participating in key battles during the war.
+                        </p>
+                    </div>
+                </div>
+            </div>
+<!-- Interview 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+                    
+                    <!-- Video -->
+                    <iframe class="card-img-top"
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/i_CKLPpWtkA?si=jaRK_qblY7_L7pkb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>>
+                    </iframe>
+
+                    <div class="card-body">
+                        <h5 class="card-title">Abdul Rahman</h5>
+                        <p class="bio">
+                            <strong>Role:</strong> Freedom Fighter<br>
+                            <strong>Location:</strong> Dhaka<br>
+                            <strong>Age (1971):</strong> 22
+                        </p>
+
+                        <p class="summary">
+                            He shares his experiences of joining the resistance and participating in key battles during the war.
+                        </p>
+                    </div>
+                </div>
+            </div>
+           
+
+            <!-- Interview 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow">
+
+                    <!-- Video -->
+                    <iframe class="card-img-top"
+                       <iframe width="560" height="315" src="https://www.youtube.com/embed/i_CKLPpWtkA?si=jaRK_qblY7_L7pkb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>>
+                    </iframe>
+
+                    <div class="card-body">
+                        <h5 class="card-title">Karim Uddin</h5>
+                        <p class="bio">
+                            <strong>Role:</strong> Journalist<br>
+                            <strong>Location:</strong> Khulna<br>
+                            <strong>Age (1971):</strong> 30
+                        </p>
+
+                        <p class="summary">
+                            He describes documenting war events and reporting under dangerous conditions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Photographs Gallery -->
+<section class="gallery-section py-5">
+    <div class="container">
+
+        <h2 class="text-center text-white mb-4">Photo Gallery</h2>
+        <p class="text-center text-light mb-5">
+            Key moments, places, and people from the Liberation War.
+        </p>
+
+        <!-- RADIO INPUTS -->
+        <input type="radio" name="filter" id="all" checked>
+        <input type="radio" name="filter" id="events">
+        <input type="radio" name="filter" id="locations">
+        <input type="radio" name="filter" id="people">
+         <!-- DROPDOWN FILTER -->
+        <div class="text-center mb-4 dropdown">
+            <button class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown">
+                Filter by Categories
+            </button>
+
+            <ul class="dropdown-menu text-center">
+                <li><label for="all" class="dropdown-item">All</label></li>
+                <li><label for="events" class="dropdown-item">Events</label></li>
+                <li><label for="locations" class="dropdown-item">Locations</label></li>
+                <li><label for="people" class="dropdown-item">People</label></li>
+            </ul>
+        </div>
+        <div class="row g-4 gallery">
+            <div class="col-md-4 box events">
+                <a href="#img1">
+                    <img src="/img/1.jpg" class="img-fluid">
+                </a>
+            </div>
+
+            <div class="col-md-4 box events">
+                <a href="#img2">
+                    <img src="/img/2.jpg" class="img-fluid">
+                </a>
+            </div>
+
+            <div class="col-md-4 box locations">
+                <a href="#img3">
+                    <img src="/img/3.jpg" class="img-fluid">
+                </a>
+            </div>
+
+            <div class="col-md-4 box locations">
+                <a href="#img4">
+                    <img src="/img/4.jpg" class="img-fluid">
+                </a>
+            </div>
+<div class="col-md-4 box people">
+                <a href="#img5">
+                    <img src="/img/5.jpg" class="img-fluid">
+                </a>
+            </div>
+
+            <div class="col-md-4 box people">
+                <a href="#img6">
+                    <img src="/img/6.jpg" class="img-fluid">
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- LIGHTBOX -->
+<div id="img1" class="lightbox"><a href="#"><img src="./img/1.jpg"></a></div>
+<div id="img2" class="lightbox"><a href="#"><img src="./img/2.jpg"></a></div>
+<div id="img3" class="lightbox"><a href="#"><img src="./img/3.jpg"></a></div>
+<div id="img4" class="lightbox"><a href="#"><img src="./img/4.jpg"></a></div>
+<div id="img5" class="lightbox"><a href="#"><img src="./img/5.jpg"></a></div>
+<div id="img6" class="lightbox"><a href="#"><img src="./img/6.jpg"></a></div>
+
+
+
+ <!-- Contact Form -->
+  <section class="card shadow-lg p-3 mb-5 bg-body-tertiary rounded container my-5">
+  <div class="mb-3 ">
+  <label for="exampleFormControlInput1" class="form-label">Name</label>
+  <input type="text" class="form-control" id="exampleFormControlInput1" >
+</div>
+ <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Subject</label>
+  <input type="text" class="form-control" id="exampleFormControlInput1" >
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Feed Back</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+<div class="mb-3">
+  <label for="formFile" class="form-label">Default file input example</label>
+  <input class="form-control" type="file" id="formFile">
+</div>
+<button type="button" class="btn btn-success">Submit</button>
+<div>
+    <h1>Contact Us</h1>
+<p>219, shantibagh,1217,Dhaka 
+Phone number:  02 9331485</p>
+</div>
+</section>
+    <!-- Footer Start -->
+<footer class="custom-footer text-white text-center text-lg-start">
+    <!-- Copyright -->
+    <div class="text-center p-3 footer-bottom">
+        © 2026 All Rights Reserved | MyLogo
+    </div>
+</footer>
+<!-- Footer End -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
